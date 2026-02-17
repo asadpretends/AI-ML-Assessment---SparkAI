@@ -1,0 +1,12 @@
+torch
+torchvision
+matplotlib
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+requests
+tqdm
+pillow
+pandas
+seaborn

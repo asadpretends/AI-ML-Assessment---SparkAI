@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset
+data/
+*.zip
+
+# Models
+*.pth
+*.pkl
+models/
+
+# Environment
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+
+# Logs and Metrics
+*.log
+*.msi
+*.exe
+*.zip
+
+# Ignore heavy ML models/data
+*.bin
+*.pth
+*.onnx
